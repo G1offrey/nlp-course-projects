@@ -19,7 +19,8 @@
 │   ├── diag.py                     转移矩阵诊断
 │   ├── make_figures.py             初始版本图表
 │   ├── make_figures_v2.py          增强版图表
-│   └── README.md                   运行方式与消融结果
+│   ├── README.md                   运行方式与消融结果
+│   └── 实验一_BiLSTM-CRF_实验报告.pdf   报告成品
 ├── exp2_attention_nmt/             实验二 · 带全局注意力的序列到序列翻译
 │   ├── data.py                     数字串→英文词串合成数据
 │   ├── model.py                    编码器 / Luong 注意力 / 解码器
@@ -28,13 +29,15 @@
 │   ├── check_offset.py             教师强制输入错位验证
 │   ├── stats_alignment.py          长度与逐位准确率拆解
 │   ├── diag.py make_figures*.py
-│   └── README.md
+│   ├── README.md
+│   └── 实验二_注意力NMT_实验报告.pdf   报告成品
 ├── exp3_lenet/                     实验三 · LeNet 激活函数控制变量
 │   ├── model.py model_train.py run_exp3.py compare_relu.py
 │   ├── model_test.py plot.py
 │   ├── exp3_result.json relu_result.json                 两组最终结果
 │   ├── exp3_train_log.csv relu_train_log.csv             逐轮曲线数据
-│   └── 实验三报告_源.md
+│   ├── 实验三报告_源.md
+│   └── 实验三_LeNet图像分类_实验报告.pdf   报告成品
 ├── exp7_transformer/               实验七 · 受限显存下的 Transformer 翻译
 │   ├── main.py config.py beam_decoder.py translate.py
 │   ├── run_train.py run_translate.py smoke_1step.py build_json.py
@@ -42,8 +45,9 @@
 │   ├── tools/                      data_loader.py, tokenizer_utils.py, create_exp_folder.py
 │   ├── tokenizer/                  my_tokenize.py, *.vocab（.model 二进制未上传）
 │   ├── requirements.txt            本实验专用依赖
-│   ├── 开始这里.md 操作步骤.md 改动记录.md
-│   └── 实验报告_源.md
+│   ├── 开始这里.md 操作步骤.md 改动记录.md（无 md 源报告）
+│   ├── 实验七_Transformer机器翻译_实验报告_最终版.docx   报告成品
+│   └── 实验七_Transformer机器翻译_实验报告.pdf           报告成品
 └── report/                         综合大作业
     ├── 大作业_源.md                唯一内容源（md）
     ├── build_docx_journal.py       md → 双栏期刊版 Word
@@ -108,7 +112,7 @@ Linux/macOS 把 `& "python.exe" "路径"` 换成 `python 路径` 即可。控制
 - **实验一、二**：语料在 `data.py` 中按模板生成，无需下载。
 - **实验三**：FashionMNIST 由 torchvision 首次运行时自动下载。
 - **实验七**：WMT18 英中语料（约 25.1 万句对，数百 MB）超出仓库容量限制，未随仓库分发；请自行从 WMT18 官方渠道获取并放入 `data/raw/`，再按 `开始这里.md` 用 `build_json.py` 转成 `data/json/`。训练好的权重、`.model` 分词器、报告用 PNG 同样未上传，可用仓库内脚本重新生成。
-- **报告成品**：双栏期刊版 Word（`report/表示对齐与评测_自然语言处理大作业_双栏期刊版.docx`）与初版 Word（`report/表示对齐与评测_自然语言处理大作业.docx`）已随仓库上传；`report/大作业_源.md` 是唯一内容源，配套构建脚本可重新生成双栏排版成品。PDF 未随仓库分发，可由脚本生成。
+- **报告成品**：双栏期刊版 Word（`report/表示对齐与评测_自然语言处理大作业_双栏期刊版.docx`）与初版 Word（`report/表示对齐与评测_自然语言处理大作业.docx`）已随仓库上传；`report/大作业_源.md` 是唯一内容源，配套构建脚本可重新生成双栏排版成品。四项实验的单独报告成品也已放入各自实验目录：实验一/二/三为 PDF，实验七同时提供最终版 Word 与 PDF（该实验报告无 md 源）。综合大作业的 PDF 未随仓库分发，可由脚本生成。
 
 ## 论文依据
 
