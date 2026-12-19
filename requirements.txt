@@ -1,0 +1,18 @@
+# 自然语言处理课程四项实验 · 公共依赖
+# 说明：torch / torchvision 需按机器CUDA情况单独安装，不在此文件内指定版本，
+#       CPU 用户直接 pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#       GPU 用户到 https://pytorch.org 选取对应 CUDA 版本的安装命令。
+# Python 版本：实验一/二/三建议 3.10；实验七建议 3.11+（见 exp7_transformer/requirements.txt）
+
+# 数值与绘图（实验一/二/三）
+numpy
+matplotlib
+
+# 实验七：Transformer 翻译
+sentencepiece==0.2.0
+sacrebleu==2.5.1
+tqdm
+
+# 大作业文档构建：md → Word / LaTeX → PDF（仅重建报告时需要）
+python-docx
+Pillow

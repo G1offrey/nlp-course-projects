@@ -1,0 +1,21 @@
+{
+  "device": "cuda",
+  "epochs": 20,
+  "batch_size": 32,
+  "lr": 0.001,
+  "seed": 42,
+  "n_train": 48000,
+  "n_val": 12000,
+  "n_test": 10000,
+  "best_epoch": 19,
+  "best_val_acc": 0.8825,
+  "test_loss": 0.36326797085476853,
+  "test_acc": 0.873,
+  "sample16_acc": 0.9375,
+  "total_sec": 227.24734902381897,
+  "mean_epoch_sec": 11.361732399463653,
+  "final_train_loss": 0.31226787306616705,
+  "final_train_acc": 0.8855,
+  "final_val_loss": 0.3407686677376429,
+  "final_val_acc": 0.8825
+}

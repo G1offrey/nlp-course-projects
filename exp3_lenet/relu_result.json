@@ -1,0 +1,18 @@
+{
+  "activation": "ReLU",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 32,
+  "lr": 0.001,
+  "n_params": 61706,
+  "sigmoid_n_params": 61706,
+  "best_epoch": 19,
+  "best_val_acc": 0.9030833333333333,
+  "test_acc": 0.8944,
+  "total_sec": 233.3712773323059,
+  "mean_epoch_sec": 11.668007588386535,
+  "final_train_loss": 0.22143504270228248,
+  "final_train_acc": 0.9178958333333334,
+  "final_val_loss": 0.29063191794852417,
+  "final_val_acc": 0.9030833333333333
+}

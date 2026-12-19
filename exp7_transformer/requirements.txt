@@ -1,0 +1,13 @@
+# 实验七 依赖清单（非 torch 部分）
+#
+# 注意：torch 不能用 requirements.txt 装。
+# RTX 5060 Ti 是 Blackwell（sm_120），必须用 CUDA 12.8 构建的 wheel：
+#     pip install torch --index-url https://download.pytorch.org/whl/cu128
+# 最低 torch 2.7.0；实测可用组合为 torch 2.10.0+cu128 / Python 3.12。
+# 老版本（cu126 及以下、torch 2.6 及以下）会报：
+#     CUDA error: no kernel image is available for execution on the device
+
+sentencepiece==0.2.0
+sacrebleu==2.5.1
+numpy
+tqdm
